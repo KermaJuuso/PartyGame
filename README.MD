@@ -1,9 +1,11 @@
-## Notes
+controllers/
+├── publicController.js     (GET - for everyone)
+└── adminController.js      (POST, DELETE - admin only)
 
-### Routes
+services/
+├── publicService.js        (read-only)
+└── adminService.js         (create, delete)
 
-/api/inhalers            ← public (GET)
-/api/inhalers/:id        ← public (GET)
-
-/api/admin/inhalers      ← admin (POST)
-/api/admin/inhalers/:id  ← admin (PUT, DELETE)
+routes/
+├── publicRoutes.js         (GET endpoints)
+└── adminRoutes.js          (POST, DELETE endpoints)
