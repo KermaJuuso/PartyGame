@@ -1,6 +1,7 @@
 const data = require("./questions");
 
 class Quest {
+    
     static all() {
         return data;
     }
