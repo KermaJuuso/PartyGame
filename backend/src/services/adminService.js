@@ -1,13 +1,6 @@
 const Quest = require('../models/quest');
 
-class QuestService {
-    getAllQuests() {
-        return Quest.all();
-    }
-
-    getRandomQuest() {
-        return Quest.randomQuest();
-    }
+class AdminService {
 
     createQuest(question, answer) {
         if (!question || !answer) {
@@ -21,4 +14,4 @@ class QuestService {
     }
 }
 
-module.exports = new QuestService();
+module.exports = new AdminService();

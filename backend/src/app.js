@@ -9,8 +9,8 @@ app.use(express.json());
 app.use(express.static(path.join(__dirname, '../../frontend')));
 
 //Routes
-app.use('/api/quests', require('./routes/questRoutes'));
-
+app.use('/api/player', require('./routes/publicRoutes'));
+app.use('/api/admin', require('./routes/adminRoutes'));
 
 // Error handling middleware
 //app.use(require('middleware/errorMiddleware'));
