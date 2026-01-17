@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "question": "Tutkimuksen mukaan ihminen nielee nukkuessaan keskimäärin ___ vuodessa.",
+    "answer": "ei yhtään hämähäkkiä"
+  },
+  {
+    "id": 2,
+    "question": "Maailman vanhin yhä käytössä oleva yritys perustettiin maahan nimeltä ___.",
+    "answer": "Japani"
+  },
+  {
+    "id": 3,
+    "question": "Tietyissä olosuhteissa banaani on luokiteltu ___.",
+    "answer": "radioaktiiviseksi"
+  },
+  {
+    "id": 4,
+    "question": "Vuonna 1977 Yhdysvallat lähetti avaruuteen viestin, joka sisälsi myös ___.",
+    "answer": "tervehdyksiä valaille"
+  },
+  {
+    "id": 5,
+    "question": "Lainsäädännöllisesti tomaatin on Yhdysvalloissa katsottu olevan ___.",
+    "answer": "vihannes"
+  },
+  {
+    "id": 6,
+    "question": "Mustekalan veri on väriltään ___ kuparipitoisuuden vuoksi.",
+    "answer": "sinistä"
+  },
+  {
+    "id": 7,
+    "question": "On olemassa virallinen maailmanennätys asiassa, jossa ihminen on ___ minuutin ajan.",
+    "answer": "tuijottanut maalia kuivumassa"
+  },
+  {
+    "id": 8,
+    "question": "Skotlannissa on enemmän ___ kuin ihmisiä.",
+    "answer": "lampaita"
+  },
+  {
+    "id": 9,
+    "question": "NASA on käyttänyt miljoonia dollareita tutkiakseen, miten ___ käyttäytyy avaruudessa.",
+    "answer": "hämähäkki"
+  },
+  {
+    "id": 10,
+    "question": "Tieteellisesti mansikka ei ole marja, mutta ___ on.",
+    "answer": "banaani"
+  }
+]
